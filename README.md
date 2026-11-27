@@ -60,3 +60,4 @@ You can start running SQL command on the terminal.
 <p>Tips: try <code>.schema</code> to see a list of CREATE TABLE commands for the db.</p>
 
 <p> If you want to go back to tthe original state of db, there is a <code>dump</code> called shiptivity.dump that you can run to restore the data to its unchanged state.
+If you do not have sqlite3 installed, follow this <a href="https://www.tutorialspoint.com/sqlite/sqlite_installation.htm">guide</a> on how to install sqlite3.
